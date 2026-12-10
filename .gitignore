@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Expo
+.expo/
+.expo-shared/
+web-build/
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Uploads and test files
+backend/uploads/
+backend/.test-uploads/
+uploads/
+
+# Vercel
+.vercel/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
+*.pem
+*.key

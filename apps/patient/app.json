@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "CareLux",
+    "slug": "carelux-patient",
+    "scheme": "carelux",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      ["expo-location", { "locationWhenInUsePermission": "CareLux uses your location to show doctors near you. You can also enter a PIN code instead." }],
+      ["expo-image-picker", { "photosPermission": "Allow CareLux to attach photos you choose to a chat.", "cameraPermission": "Allow CareLux to take a photo to send in a chat." }],
+      ["expo-notifications", { "defaultChannel": "default" }]
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.carelux.patient"
+    },
+    "android": {
+      "package": "com.carelux.patient",
+      "adaptiveIcon": {
+        "backgroundColor": "#0E8F8A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": true,
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION", "CAMERA", "RECORD_AUDIO"]
+    },
+    "experiments": { "typedRoutes": false }
+  }
+}
