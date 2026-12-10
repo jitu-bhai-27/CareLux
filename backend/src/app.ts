@@ -45,3 +45,7 @@ export function buildApp() {
   app.use(errorHandler);
   return app;
 }
+
+// Vercel Express entrypoint. Local development continues using main.ts.
+const app = buildApp();
+export default app;

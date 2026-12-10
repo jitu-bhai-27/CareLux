@@ -1,7 +1,12 @@
 import { Pool, PoolClient } from 'pg';
 import { config } from '../config';
 
-export const pool = new Pool({ connectionString: config.databaseUrl, max: 10 });
+export const pool = new Pool({
+  connectionString: config.databaseUrl,
+  max: Number(process.env.PG_POOL_MAX ?? (process.env.NODE_ENV === 'production' ? 2 : 10)),
+  idleTimeoutMillis: 10000,
+  connectionTimeoutMillis: 10000,
+});
 
 export type Db = Pick<Pool, 'query'> | PoolClient;
 
