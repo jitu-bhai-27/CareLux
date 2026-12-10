@@ -12,7 +12,7 @@ export const config = {
   otpTtlSec: 5 * 60,
   uploadDir: env.UPLOAD_DIR ?? './uploads',
   supabaseUrl: env.SUPABASE_URL ?? env.CARELUX_SUPABASE_URL ?? '',
-  supabaseServiceRoleKey: env.SUPABASE_SERVICE_ROLE_KEY ?? env.CARELUX_SUPABASE_SERVICE_ROLE_KEY ?? '',
+  supabaseServiceRoleKey: env.SUPABASE_SECRET_KEY ?? env.SUPABASE_SERVICE_ROLE_KEY ?? env.CARELUX_SUPABASE_SERVICE_ROLE_KEY ?? '',
   maxUploadBytes: 25 * 1024 * 1024,
 };
 
